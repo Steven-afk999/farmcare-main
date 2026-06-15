@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024702838627",
+    "project_id": "projek-ppl-farmcare-2b73b",
+    "storage_bucket": "projek-ppl-farmcare-2b73b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024702838627:android:379a18ae685da781698556",
+        "android_client_info": {
+          "package_name": "com.example.farmcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwnlumTG9ARhAQkYX-lN5wrCamG-3SWeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
